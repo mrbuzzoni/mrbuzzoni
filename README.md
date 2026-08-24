@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:a855f7&height=200&section=header&text=Mr.Buzzoni&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=python%20%7C%20dao%20%7C%20vibe&descAlignY=60&descSize=22" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:a855f7&height=200&section=header&text=mrbuzzoni&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=python%20%7C%20dao%20%7C%20vibe&descAlignY=60&descSize=22" />
 
 </div>
 
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mr.Buzzoni&color=a855f7&style=flat-square&label=PROFILE+VIEWS" alt="Visitors" />
+  <img src="https://komarev.com/ghpvc/?username=mrbuzzoni&color=a855f7&style=flat-square&label=PROFILE+VIEWS" alt="Visitors" />
 </p>
 
 ---
