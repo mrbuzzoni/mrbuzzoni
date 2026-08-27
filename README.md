@@ -5,11 +5,14 @@
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Building+tools+that+actually+ship.;Python+%7C+DAO+%7C+VIBE;Automation+%26+Internet-native+systems." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=550&lines=Building+tools+that+actually+ship.;AI+agents+%7C+Automation+%7C+DAO;Exploring+internet-native+systems." alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mrbuzzoni&color=a855f7&style=flat-square&label=PROFILE+VIEWS" alt="Visitors" />
+  <a href="https://x.com/polydao">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=mrbuzzoni&color=a855f7&style=for-the-badge&label=PROFILE+VIEWS" alt="Visitors" />
 </p>
 
 ---
@@ -18,7 +21,7 @@
 
 ```python
 developer = {
-    "focus":    ["automation", "internet-native coordination", "DAO tooling"],
+    "focus":    ["AI agents", "Claude Skills & automation", "DAO tooling", "prediction markets"],
     "values":   ["readable code", "simple tools", "things that ship"],
     "learning": ["by building — not by reading"],
     "status":   "always experimenting 🔬",
@@ -43,10 +46,10 @@ developer = {
 
 | Area | Description |
 |---|---|
-| ⚙️ Scripts & Utilities | Small focused tools that solve real problems |
-| 🧩 Prototypes | Learning-by-building, not theory-only |
-| 🔁 Automation | Workflows, scrapers, and tooling experiments |
-| 🌐 DAO & Web3 | Internet-native coordination experiments |
+| 🤖 AI Agents & Claude Skills | Building, testing, and curating skills/workflows for autonomous coding agents |
+| ⚙️ Scripts & Automation | Small focused tools, scrapers, and workflows that solve real problems |
+| 🌐 DAO & Web3 | Internet-native coordination and governance experiments |
+| 📈 Prediction Markets | Research, tooling, and analytics for trading & forecasting platforms |
 
 > Nothing here is static — repos evolve as I do.
 
@@ -77,4 +80,4 @@ developer = {
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:a855f7&height=100&section=footer" />
 
-</
+</div>
