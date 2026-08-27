@@ -60,27 +60,6 @@ developer = {
 
 ---
 
-## 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mrbuzzoni&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" />
-</p>
-
----
-
-## 📊 Stats
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mrbuzzoni&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&count_private=true&include_all_commits=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrbuzzoni&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats-eight.vercel.app/?user=mrbuzzoni&theme=radical&hide_border=true&background=0d1117&fire=a855f7&ring=6e40c9&currStreakLabel=a855f7" alt="GitHub Streak" />
-</p>
-
----
-
 ## 🗂️ Profile Summary
 
 <p align="center">
@@ -90,14 +69,6 @@ developer = {
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mrbuzzoni&theme=github_dark" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mrbuzzoni&theme=github_dark&utcOffset=3" />
-</p>
-
----
-
-## 📈 Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mrbuzzoni&theme=react-dark&bg_color=0d1117&color=a855f7&line=6e40c9&point=ffffff&hide_border=true" />
 </p>
 
 ---
