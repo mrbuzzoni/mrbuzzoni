@@ -1,22 +1,13 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:a855f7&height=200&section=header&text=mrbuzzoni&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=python%20%7C%20dao%20%7C%20vibe&descAlignY=60&descSize=22" />
-
-</div>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=550&lines=Building+tools+that+actually+ship.;AI+agents+%7C+Automation+%7C+DAO;Exploring+internet-native+systems." alt="Typing SVG" />
+  <img src="assets/hero.svg" alt="mrbuzzoni: python | dao | vibe" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://x.com/polydao">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/github/followers/mrbuzzoni?label=Followers&style=for-the-badge&color=a855f7&labelColor=0d1117" />
+  <a href="https://x.com/polydao"><img src="https://img.shields.io/badge/X-%40polydao-a855f7?style=for-the-badge&logo=x&logoColor=white" alt="X: @polydao" /></a>
+  <a href="https://polynter.net"><img src="https://img.shields.io/badge/site-polynter.net-a855f7?style=for-the-badge" alt="Site: polynter.net" /></a>
+  <a href="https://github.com/mrbuzzoni?tab=followers"><img src="https://img.shields.io/github/followers/mrbuzzoni?label=Followers&style=for-the-badge&color=a855f7" alt="GitHub followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=mrbuzzoni&color=a855f7&style=for-the-badge&label=PROFILE+VIEWS" alt="Visitors" />
 </p>
-
----
 
 ## 🧠 About Me
 
@@ -29,60 +20,71 @@ developer = {
 }
 ```
 
----
+## 🧪 What I Work On
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 AI Agents &amp; Claude Skills</h3>
+      <p>Building, testing, and curating skills/workflows for autonomous coding agents</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ Scripts &amp; Automation</h3>
+      <p>Small focused tools, scrapers, and workflows that solve real problems</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 DAO &amp; Web3</h3>
+      <p>Internet-native coordination and governance experiments</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📈 Prediction Markets</h3>
+      <p>Research, tooling, and analytics for trading &amp; forecasting platforms</p>
+    </td>
+  </tr>
+</table>
+
+> Nothing here is static — repos evolve as I do.
 
 ## 🔧 Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Cnodejs%2Csolidity%2Cdocker%2Cgit%2Cvercel%2Cvscode&theme=light" />
+    <img src="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Cnodejs%2Csolidity%2Cdocker%2Cgit%2Cvercel%2Cvscode&theme=dark" alt="Python, JavaScript, TypeScript, Node.js, Solidity, Docker, Git, Vercel, VS Code" />
+  </picture>
 </p>
-
----
-
-## 🧪 What I Work On
-
-| Area | Description |
-|---|---|
-| 🤖 AI Agents & Claude Skills | Building, testing, and curating skills/workflows for autonomous coding agents |
-| ⚙️ Scripts & Automation | Small focused tools, scrapers, and workflows that solve real problems |
-| 🌐 DAO & Web3 | Internet-native coordination and governance experiments |
-| 📈 Prediction Markets | Research, tooling, and analytics for trading & forecasting platforms |
-
-> Nothing here is static — repos evolve as I do.
-
----
 
 ## 🗂️ Profile Summary
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mrbuzzoni&theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mrbuzzoni&theme=github_dark" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mrbuzzoni&theme=buefy" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mrbuzzoni&theme=midnight_purple" alt="Top languages by repo" width="49%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mrbuzzoni&theme=buefy" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mrbuzzoni&theme=midnight_purple" alt="Top languages by commit" width="49%" />
+  </picture>
 </p>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mrbuzzoni&theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mrbuzzoni&theme=github_dark&utcOffset=3" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mrbuzzoni&theme=buefy" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mrbuzzoni&theme=midnight_purple" alt="GitHub stats" width="49%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mrbuzzoni&theme=buefy&utcOffset=3" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mrbuzzoni&theme=midnight_purple&utcOffset=3" alt="Productive time" width="49%" />
+  </picture>
 </p>
-
----
 
 ## 💬 Random Dev Quote
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
 </p>
 
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:a855f7&height=100&section=footer" />
-
-</div>
+<p align="center">
+  <img src="assets/footer.svg" alt="" width="100%" />
+</p>
