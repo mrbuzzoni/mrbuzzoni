@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 90" width="1280" height="90" role="img" aria-label="">
-<defs><linearGradient id="l"><stop offset="0" stop-color="#a855f7" stop-opacity="0"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></linearGradient></defs>
-<style>.e{animation:b 7s infinite}@keyframes b{0%,44%,50%,100%{transform:scale(1)}47%{transform:scale(1.25,.05)}}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style>
-<rect y="44" width="1280" height="2" fill="url(#l)"/>
-<g transform="translate(612 45)"><path class="e" d="M0 -34L3 -3 34 0 3 3 0 34 -3 3 -34 0 -3 -3Z" fill="#a855f7"/></g><g transform="translate(668 45)"><path class="e" d="M0 -34L3 -3 34 0 3 3 0 34 -3 3 -34 0 -3 -3Z" fill="#a855f7"/></g>
-</svg>
